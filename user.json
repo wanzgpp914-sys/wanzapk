@@ -87,5 +87,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760022277205
+  },
+  {
+    "username": "riat",
+    "password": "riat0132",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760025583357
   }
 ]
