@@ -1,6 +1,14 @@
 [
-     {
-       "username": "admin",
-       "password": "admin123",
-     }
+  {
+    "username": "wanz",
+    "password": "wanz1",
+    "role": "admin",
+    "expired": "Permanent"
+  },
+  {
+    "username": "test",
+    "password": "123",
+    "role": "owner",
+    "expired": "Permanent"
+  }
 ]
