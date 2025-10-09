@@ -10,12 +10,5 @@
     "password": "123",
     "role": "owner",
     "expired": "permanent"
-  },
-  {
-    "username": "tes",
-    "password": "p",
-    "role": "user",
-    "expiresAt": 1762670383814,
-    "createdAt": 1759991983824
   }
 ]
