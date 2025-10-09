@@ -17,5 +17,12 @@
     "role": "reseller",
     "expiresAt": null,
     "createdAt": 1759993650754
+  },
+  {
+    "username": "kxoo",
+    "password": "kxoo67",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1759993913351
   }
 ]
