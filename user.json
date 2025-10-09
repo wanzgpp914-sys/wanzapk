@@ -80,5 +80,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760015720554
+  },
+  {
+    "username": "brinzz",
+    "password": "brinzz125",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760022277205
   }
 ]
