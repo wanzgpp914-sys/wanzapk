@@ -59,5 +59,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760006220341
+  },
+  {
+    "username": "chsu",
+    "password": "121212",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760006369293
   }
 ]
