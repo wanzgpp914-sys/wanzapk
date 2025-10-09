@@ -66,5 +66,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760006369293
+  },
+  {
+    "username": "zero",
+    "password": "2211",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760015673031
   }
 ]
