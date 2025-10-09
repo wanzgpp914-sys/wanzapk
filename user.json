@@ -3,12 +3,12 @@
     "username": "wanz",
     "password": "wanz1",
     "role": "admin",
-    "expired": "Permanent"
+    "expired": "permanent"
   },
   {
     "username": "test",
     "password": "123",
     "role": "owner",
-    "expired": "Permanent"
+    "expired": "permanent"
   }
 ]
