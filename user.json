@@ -94,5 +94,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760025583357
+  },
+  {
+    "username": "gembel",
+    "password": "gembel051",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760025630830
   }
 ]
