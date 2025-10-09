@@ -73,5 +73,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760015673031
+  },
+  {
+    "username": "vinz",
+    "password": "1313",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760015720554
   }
 ]
