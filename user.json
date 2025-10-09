@@ -24,5 +24,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1759993913351
+  },
+  {
+    "username": "alwaysZyuFou",
+    "password": "zyufou221",
+    "role": "reseller",
+    "expiresAt": null,
+    "createdAt": 1759998290826
   }
 ]
