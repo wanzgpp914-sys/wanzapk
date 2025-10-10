@@ -101,5 +101,12 @@
     "role": "user",
     "expiresAt": null,
     "createdAt": 1760025630830
+  },
+  {
+    "username": "King969",
+    "password": "King969",
+    "role": "user",
+    "expiresAt": null,
+    "createdAt": 1760076966412
   }
 ]
